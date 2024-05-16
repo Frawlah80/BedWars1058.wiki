@@ -1,10 +1,10 @@
 | Placeholder | Description |
 | --- | --- |
 | %bw1058_arena_status% | Get the arena status |
-| %bw1058_arena_status_<arena>% | Get the arena status |
-| %bw1058_arena_count_<arena>% | Get the number of players playing in an arena |
-| %bw1058_group_count_<group>% | Get the number of players playing in a group |
-| %bw1058_arena_group_<arena>% | Get the group of an arena |
+| %bw1058_arena_status_(arena)% | Get the arena status |
+| %bw1058_arena_count_(arena)% | Get the number of players playing in an arena |
+| %bw1058_group_count_(group)% | Get the number of players playing in a group |
+| %bw1058_arena_group_(arena)% | Get the group of an arena |
 | %bw1058_stats_firstplay% | Get the first play date |
 | %bw1058_stats_lastplay% | Get the last play date |
 | %bw1058_stats_total_kills% | Get normal kills with final kills |
@@ -46,3 +46,7 @@
 | %bw1058_player_req_xp% | Returns the required xp |
 | %bw1058_player_status% | Get the player's status |
 | %bw1058_current_arena_group% | Get the current arena group |
+| %bw1058_elapsed_time% | Get the time played in a game |
+| %bw1058_arena_displayname% | Get the arena's display name |
+| %bw1058_arena_name% | Get the arena's name |
+| %bw1058_team_letter% | Get the team name's first letter |
